@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #eee;
+    font-family: Arial, sans-serif;
+}
+header h1{
+    background-color: blue;
+    color: white;
+    padding: 20px 40px;
+    font-size: 38px;
+}
+.menu{
+    background:#123b80;
+    list-style:none;
+    padding:12px 40px;
+}
+
+.menu li{
+    display:inline-block;
+    margin-right:35px;
+}
+
+.menu li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+.main{
+    float: left;
+    width: 65%;
+    padding: 10px;
+}
+
+.cajanoti1{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    margin: 20px;
+    border: 1px solid #b8c9e8;
+}
+.noti1 , .noti23{
+    background-color:  #b8c9e8;
+    color: rgba(3, 73, 202, 0.973);
+    border: 1px solid #b8c9e8;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.cont2{
+    
+    border: 1px solid #b8c9e8;
+    margin: 20px;
+    padding: 1px;
+}
+
+
+
+.arti{
+    background-color:sandybrown;
+    color: black;
+    height: 500px;
+    float: right;
+    width: 30%;
+    padding: 10px;
+    margin: 20px 10px 20px 0px;
+    
+}
+footer{
+    background-color: #222;
+    clear: both;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    height: 50px;
+    width: 100%;
+
+}
